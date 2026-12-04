@@ -1,5 +1,5 @@
 # Hi 👋, I'm Aman
-**An AI Engineer | Data Scientist from India**
+**An AI Engineer | Data Scientist from India.**
 
 - Passionate about Tech, with equal enthusiasm for Traveling, Cricket, Singing, Drawing, and Geopolitics.
 
